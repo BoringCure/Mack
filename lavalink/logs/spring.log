@@ -1,0 +1,162 @@
+2022-09-10 01:50:21.872  INFO 30040 --- [main] lavalink.server.Launcher                 : Starting Launcher on DESKTOP-M4LQCSF with PID 30040 (C:\Users\matth\OneDrive\Desktop\Mack Ver 2\lavalink\Lavalink.jar started by matth in C:\Users\matth\OneDrive\Desktop\Mack Ver 2\lavalink)
+2022-09-10 01:50:21.874  INFO 30040 --- [main] lavalink.server.Launcher                 : No active profile set, falling back to default profiles: default
+2022-09-10 01:50:22.057  WARN 30040 --- [background-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+2022-09-10 01:50:22.779  INFO 30040 --- [main] lavalink.server.Launcher                 : Started Launcher in 1.28 seconds (JVM running for 1.746)
+2022-09-10 01:50:22.780  INFO 30040 --- [main] lavalink.server.Launcher                 : You can safely ignore the big red warning about illegal reflection. See https://github.com/freyacodes/Lavalink/issues/295
+2022-09-10 01:50:22.814  INFO 30040 --- [main] lavalink.server.Launcher                 : 
+
+[32m       .  [31m _                  _ _       _    [32m__ _ _
+[32m      /\\ [31m| | __ ___   ____ _| (_)_ __ | | __[32m\ \ \ \
+[32m     ( ( )[31m| |/ _` \ \ / / _` | | | '_ \| |/ /[32m \ \ \ \
+[32m      \\/ [31m| | (_| |\ V / (_| | | | | | |   < [32m  ) ) ) )
+[32m       '  [31m|_|\__,_| \_/ \__,_|_|_|_| |_|_|\_\[32m / / / /
+[0m    =========================================[32m/_/_/_/[0m
+
+	Version:        608d24ddb2b7b63d5b4aa23151e8dfa924de5392-SNAPSHOT
+	Build:          1347
+	Build time:     26.05.2022 14:29:26 UTC
+	Branch          walkyst-koe-fork
+	Commit:         608d24d
+	Commit time:    27.04.2022 18:20:57 UTC
+	JVM:            11.0.12
+	Lavaplayer      1.3.98-devoxin
+
+2022-09-10 01:50:22.820  INFO 30040 --- [main] lavalink.server.Launcher                 : No active profile set, falling back to default profiles: default
+2022-09-10 01:50:23.325  WARN 30040 --- [main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2022-09-10 01:50:23.340  INFO 30040 --- [main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2022-09-10 01:50:23.340  INFO 30040 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 518 ms
+2022-09-10 01:50:23.389  WARN 30040 --- [main] l.server.config.SentryConfiguration      : Turning off sentry
+2022-09-10 01:50:23.613  INFO 30040 --- [main] c.s.d.l.tools.GarbageCollectionMonitor   : GC monitoring enabled, reporting results every 2 minutes.
+2022-09-10 01:50:23.748  INFO 30040 --- [main] lavalink.server.config.KoeConfiguration  : OS: Windows 10, Arch: amd64
+2022-09-10 01:50:23.748  WARN 30040 --- [main] lavalink.server.config.KoeConfiguration  : This system and architecture appears to not support native audio sending! GC pauses may cause your bot to stutter during playback.
+2022-09-10 01:50:23.809  INFO 30040 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2022-09-10 01:50:23.899  INFO 30040 --- [main] org.xnio                                 : XNIO version 3.3.8.Final
+2022-09-10 01:50:23.906  INFO 30040 --- [main] org.xnio.nio                             : XNIO NIO Implementation Version 3.3.8.Final
+2022-09-10 01:50:23.939  INFO 30040 --- [main] o.s.b.w.e.u.UndertowServletWebServer     : Undertow started on port(s) 2333 (http) with context path ''
+2022-09-10 01:50:23.939  INFO 30040 --- [main] lavalink.server.Launcher                 : Started Launcher in 1.156 seconds (JVM running for 2.906)
+2022-09-10 01:50:32.247  INFO 9104 --- [main] lavalink.server.Launcher                 : Starting Launcher on DESKTOP-M4LQCSF with PID 9104 (C:\Users\matth\OneDrive\Desktop\Mack Ver 2\lavalink\Lavalink.jar started by matth in C:\Users\matth\OneDrive\Desktop\Mack Ver 2\lavalink)
+2022-09-10 01:50:32.249  INFO 9104 --- [main] lavalink.server.Launcher                 : No active profile set, falling back to default profiles: default
+2022-09-10 01:50:32.320  WARN 9104 --- [background-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+2022-09-10 01:50:32.946  INFO 9104 --- [main] lavalink.server.Launcher                 : Started Launcher in 1.019 seconds (JVM running for 1.324)
+2022-09-10 01:50:32.947  INFO 9104 --- [main] lavalink.server.Launcher                 : You can safely ignore the big red warning about illegal reflection. See https://github.com/freyacodes/Lavalink/issues/295
+2022-09-10 01:50:32.982  INFO 9104 --- [main] lavalink.server.Launcher                 : 
+
+[32m       .  [31m _                  _ _       _    [32m__ _ _
+[32m      /\\ [31m| | __ ___   ____ _| (_)_ __ | | __[32m\ \ \ \
+[32m     ( ( )[31m| |/ _` \ \ / / _` | | | '_ \| |/ /[32m \ \ \ \
+[32m      \\/ [31m| | (_| |\ V / (_| | | | | | |   < [32m  ) ) ) )
+[32m       '  [31m|_|\__,_| \_/ \__,_|_|_|_| |_|_|\_\[32m / / / /
+[0m    =========================================[32m/_/_/_/[0m
+
+	Version:        608d24ddb2b7b63d5b4aa23151e8dfa924de5392-SNAPSHOT
+	Build:          1347
+	Build time:     26.05.2022 14:29:26 UTC
+	Branch          walkyst-koe-fork
+	Commit:         608d24d
+	Commit time:    27.04.2022 18:20:57 UTC
+	JVM:            11.0.12
+	Lavaplayer      1.3.98-devoxin
+
+2022-09-10 01:50:32.988  INFO 9104 --- [main] lavalink.server.Launcher                 : No active profile set, falling back to default profiles: default
+2022-09-10 01:50:33.455  WARN 9104 --- [main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2022-09-10 01:50:33.470  INFO 9104 --- [main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2022-09-10 01:50:33.470  INFO 9104 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 480 ms
+2022-09-10 01:50:33.515  WARN 9104 --- [main] l.server.config.SentryConfiguration      : Turning off sentry
+2022-09-10 01:50:33.714  INFO 9104 --- [main] c.s.d.l.tools.GarbageCollectionMonitor   : GC monitoring enabled, reporting results every 2 minutes.
+2022-09-10 01:50:33.841  INFO 9104 --- [main] lavalink.server.config.KoeConfiguration  : OS: Windows 10, Arch: amd64
+2022-09-10 01:50:33.842  WARN 9104 --- [main] lavalink.server.config.KoeConfiguration  : This system and architecture appears to not support native audio sending! GC pauses may cause your bot to stutter during playback.
+2022-09-10 01:50:33.908  INFO 9104 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2022-09-10 01:50:34.001  INFO 9104 --- [main] org.xnio                                 : XNIO version 3.3.8.Final
+2022-09-10 01:50:34.010  INFO 9104 --- [main] org.xnio.nio                             : XNIO NIO Implementation Version 3.3.8.Final
+2022-09-10 01:50:34.050  INFO 9104 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2022-09-10 01:50:34.052 ERROR 9104 --- [main] lavalink.server.Launcher                 : Application failed
+
+org.springframework.boot.web.server.PortInUseException: Port 2333 is already in use
+	at org.springframework.boot.web.embedded.undertow.UndertowServletWebServer.start(UndertowServletWebServer.java:154) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.startWebServer(ServletWebServerApplicationContext.java:297) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.finishRefresh(ServletWebServerApplicationContext.java:163) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:552) ~[spring-context-5.1.9.RELEASE.jar!/:5.1.9.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:391) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:140) ~[spring-boot-2.1.8.RELEASE.jar!/:2.1.8.RELEASE]
+	at lavalink.server.Launcher.launchMain(Launcher.kt:159) ~[classes!/:na]
+	at lavalink.server.Launcher.main(Launcher.kt:126) ~[classes!/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566) ~[na:na]
+	at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:48) ~[Lavalink.jar:na]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:87) ~[Lavalink.jar:na]
+	at org.springframework.boot.loader.Launcher.launch(Launcher.java:51) ~[Lavalink.jar:na]
+	at org.springframework.boot.loader.JarLauncher.main(JarLauncher.java:52) ~[Lavalink.jar:na]
+
+2022-09-10 01:50:34.054 ERROR 9104 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 2333 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 2333 or configure this application to listen on another port.
+
+2022-09-10 01:50:34.056  INFO 9104 --- [main] c.s.d.l.tools.GarbageCollectionMonitor   : GC monitoring disabled.
+2022-09-10 01:50:34.058  INFO 9104 --- [Thread-1] o.s.s.concurrent.ThreadPoolTaskExecutor  : Shutting down ExecutorService 'applicationTaskExecutor'
+2022-09-10 01:51:01.863  INFO 28040 --- [main] lavalink.server.Launcher                 : Starting Launcher on DESKTOP-M4LQCSF with PID 28040 (C:\Users\matth\OneDrive\Desktop\Mack Ver 2\lavalink\Lavalink.jar started by matth in C:\Users\matth\OneDrive\Desktop\Mack Ver 2\lavalink)
+2022-09-10 01:51:01.866  INFO 28040 --- [main] lavalink.server.Launcher                 : No active profile set, falling back to default profiles: default
+2022-09-10 01:51:01.938  WARN 28040 --- [background-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+2022-09-10 01:51:02.545  INFO 28040 --- [main] lavalink.server.Launcher                 : Started Launcher in 0.984 seconds (JVM running for 1.278)
+2022-09-10 01:51:02.546  INFO 28040 --- [main] lavalink.server.Launcher                 : You can safely ignore the big red warning about illegal reflection. See https://github.com/freyacodes/Lavalink/issues/295
+2022-09-10 01:51:02.581  INFO 28040 --- [main] lavalink.server.Launcher                 : 
+
+[32m       .  [31m _                  _ _       _    [32m__ _ _
+[32m      /\\ [31m| | __ ___   ____ _| (_)_ __ | | __[32m\ \ \ \
+[32m     ( ( )[31m| |/ _` \ \ / / _` | | | '_ \| |/ /[32m \ \ \ \
+[32m      \\/ [31m| | (_| |\ V / (_| | | | | | |   < [32m  ) ) ) )
+[32m       '  [31m|_|\__,_| \_/ \__,_|_|_|_| |_|_|\_\[32m / / / /
+[0m    =========================================[32m/_/_/_/[0m
+
+	Version:        608d24ddb2b7b63d5b4aa23151e8dfa924de5392-SNAPSHOT
+	Build:          1347
+	Build time:     26.05.2022 14:29:26 UTC
+	Branch          walkyst-koe-fork
+	Commit:         608d24d
+	Commit time:    27.04.2022 18:20:57 UTC
+	JVM:            11.0.12
+	Lavaplayer      1.3.98-devoxin
+
+2022-09-10 01:51:02.588  INFO 28040 --- [main] lavalink.server.Launcher                 : No active profile set, falling back to default profiles: default
+2022-09-10 01:51:03.071  WARN 28040 --- [main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2022-09-10 01:51:03.086  INFO 28040 --- [main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2022-09-10 01:51:03.086  INFO 28040 --- [main] o.s.web.context.ContextLoader            : Root WebApplicationContext: initialization completed in 496 ms
+2022-09-10 01:51:03.130  WARN 28040 --- [main] l.server.config.SentryConfiguration      : Turning off sentry
+2022-09-10 01:51:03.330  INFO 28040 --- [main] c.s.d.l.tools.GarbageCollectionMonitor   : GC monitoring enabled, reporting results every 2 minutes.
+2022-09-10 01:51:03.456  INFO 28040 --- [main] lavalink.server.config.KoeConfiguration  : OS: Windows 10, Arch: amd64
+2022-09-10 01:51:03.456  WARN 28040 --- [main] lavalink.server.config.KoeConfiguration  : This system and architecture appears to not support native audio sending! GC pauses may cause your bot to stutter during playback.
+2022-09-10 01:51:03.522  INFO 28040 --- [main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2022-09-10 01:51:03.606  INFO 28040 --- [main] org.xnio                                 : XNIO version 3.3.8.Final
+2022-09-10 01:51:03.612  INFO 28040 --- [main] org.xnio.nio                             : XNIO NIO Implementation Version 3.3.8.Final
+2022-09-10 01:51:03.645  INFO 28040 --- [main] o.s.b.w.e.u.UndertowServletWebServer     : Undertow started on port(s) 2333 (http) with context path ''
+2022-09-10 01:51:03.646  INFO 28040 --- [main] lavalink.server.Launcher                 : Started Launcher in 1.097 seconds (JVM running for 2.379)
+2022-09-10 01:51:15.914  INFO 28040 --- [XNIO-1 task-1] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2022-09-10 01:51:15.915  INFO 28040 --- [XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2022-09-10 01:51:15.919  INFO 28040 --- [XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2022-09-10 01:51:15.932  INFO 28040 --- [XNIO-1 task-1] l.server.io.HandshakeInterceptorImpl     : Incoming connection from /127.0.0.1:58622
+2022-09-10 01:51:15.973  INFO 28040 --- [XNIO-1 task-1] lavalink.server.io.SocketServer          : Connection successfully established
+2022-09-10 01:51:15.973  WARN 28040 --- [XNIO-1 task-1] lavalink.server.io.SocketServer          : Library developers: Please specify a 'Client-Name' header. User agent: Python/3.10 aiohttp/3.7.4.post0
+2022-09-10 01:51:41.438  INFO 28040 --- [XNIO-1 task-2] l.server.player.AudioLoaderRestHandler   : Got request to load for identifier "ytsearch:something"
+2022-09-10 01:51:41.518  INFO 28040 --- [XNIO-1 I/O-10] lavalink.server.io.SocketServer          : {"op": "voiceUpdate", "guildId": "899742403852898315", "sessionId": "4faa3bfd821b5133189d6ce80c0ed7b4", "event": {"token": "042f0bbd963138e1", "guild_id": "899742403852898315", "endpoint": "us-central9560.discord.media:443"}}
+2022-09-10 01:51:42.260  INFO 28040 --- [lava-daemon-pool-info-loader-2-thread-1] lavalink.server.player.AudioLoader       : Loaded playlist Search results for: something
+2022-09-10 01:51:46.516  INFO 28040 --- [XNIO-1 I/O-10] lavalink.server.io.SocketServer          : {"op": "play", "guildId": "899742403852898315", "track": "QAAAfAIAF1RoZSBCZWF0bGVzIC0gU29tZXRoaW5nAAtUaGUgQmVhdGxlcwAAAAAAAt5gAAtVZWxEcloxYUZlWQABACtodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PVVlbERyWjFhRmVZAAd5b3V0dWJlAAAAAAAAAAA=", "noReplace": false, "startTime": "0"}
+2022-09-10 01:52:58.730  INFO 28040 --- [XNIO-1 I/O-10] lavalink.server.io.SocketServer          : {"op": "stop", "guildId": "899742403852898315"}
+2022-09-10 01:52:58.732  INFO 28040 --- [XNIO-1 I/O-10] lavalink.server.io.SocketServer          : {"op": "destroy", "guildId": "899742403852898315"}
+2022-09-10 01:53:07.118  INFO 28040 --- [XNIO-1 I/O-10] lavalink.server.io.SocketServer          : Connection closed from /127.0.0.1:58622 -- CloseStatus[code=1006, reason=]
+2022-09-10 01:53:07.118  INFO 28040 --- [XNIO-1 I/O-10] lavalink.server.io.SocketContext         : Shutting down 0 playing players.
