@@ -1,16 +1,9 @@
-# Rollback
+# Mack Rollback Procedure
 
-## View History
+## Purpose
 
-git log --oneline
+This procedure restores the application to the previously known working
+Git revision when a deployment introduces a failure.
 
-## Checkout Previous Version
+## Identify Recent Commits
 
-git checkout <commit>
-
-docker compose up -d --build
-
-## Return to Main
-
-git checkout main
-git pull

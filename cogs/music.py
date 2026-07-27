@@ -1,8 +1,8 @@
-import os
+import asyncio
 import json
 import math
+import os
 import random
-import asyncio
 import traceback
 from pathlib import Path
 
@@ -10,7 +10,6 @@ import aiohttp
 import discord
 import wavelink
 from discord.ext import commands
-
 
 PLAYLIST_DIR = Path("./data/playlists")
 
@@ -28,7 +27,7 @@ def format_ms(ms):
 
 def parse_time(value):
     value = value.strip()
-    if value.startswith("+") or value.startswith("-"):
+    if value.startswith(("+", "-")):
         sign = 1 if value[0] == "+" else -1
         return sign * int(value[1:]) * 1000, True
 
@@ -258,7 +257,7 @@ class Music(commands.Cog):
         self.cancel_idle(ctx.guild.id)
 
         try:
-            if query.startswith("http://") or query.startswith("https://"):
+            if query.startswith(("http://", "https://")):
                 result = await wavelink.Playable.search(query)
                 tracks = normalize_tracks(result)
                 if not tracks:
@@ -343,7 +342,7 @@ class Music(commands.Cog):
         player = ctx.voice_client
 
         try:
-            if query.startswith("http://") or query.startswith("https://"):
+            if query.startswith(("http://", "https://")):
                 tracks = normalize_tracks(await wavelink.Playable.search(query))
                 if not tracks:
                     return await ctx.send("No results found.")
@@ -755,7 +754,7 @@ class Music(commands.Cog):
         await ctx.send(f"Deleted playlist **{name}**.")
 
     @commands.command()
-    async def lyrics(self, ctx, *, query: str = None):
+    async def lyrics(self, ctx, *, query: str | None = None):
         player = ctx.voice_client
 
         if not query:

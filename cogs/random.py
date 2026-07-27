@@ -1,6 +1,6 @@
-import json
-import requests
 from random import choice
+
+import requests
 from discord.ext import commands
 
 

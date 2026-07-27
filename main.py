@@ -1,9 +1,9 @@
 import os
-import json
-import requests
-import discord
-from discord.ext import commands, tasks
 from random import choice
+
+import discord
+import requests
+from discord.ext import commands, tasks
 
 status = ["Back from the dead"]
 

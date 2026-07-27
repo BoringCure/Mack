@@ -1,5 +1,5 @@
-import os
 import asyncio
+import os
 import random
 
 import wavelink
@@ -102,7 +102,7 @@ class Music(commands.Cog):
         if "youtube.com" in query or "youtu.be" in query:
             return await ctx.send("YouTube is disabled for now. Use SoundCloud links/search or Spotify/Apple links if configured.")
 
-        if query.startswith("http://") or query.startswith("https://"):
+        if query.startswith(("http://", "https://")):
             tracks = await wavelink.Playable.search(query)
             if not tracks:
                 return await ctx.send("No results found.")
