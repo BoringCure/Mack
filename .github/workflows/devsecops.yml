@@ -1,0 +1,234 @@
+name: Mack DevSecOps Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mack-devsecops-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  code-quality:
+    name: Code Quality
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Ruff
+        run: python -m pip install --upgrade ruff
+
+      - name: Run Ruff
+        run: |
+          ruff check . \
+            --exclude backups,disabled-plugins \
+            --output-format=github
+
+  application-validation:
+    name: Application Validation
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install application dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compile Python source
+        run: |
+          python -m compileall \
+            -q \
+            -x '(^|/)(backups|disabled-plugins)/' \
+            .
+
+      - name: Verify required modules import
+        env:
+          TOKEN: pipeline-placeholder-not-a-real-token
+        run: |
+          python - <<'PY'
+          import aiohttp
+          import discord
+          import nacl
+          import requests
+          import wavelink
+
+          print("Application dependencies imported successfully.")
+          PY
+
+  code-security:
+    name: Code Security
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install security scanners
+        run: |
+          python -m pip install --upgrade \
+            bandit \
+            pip-audit
+
+      - name: Run Bandit static analysis
+        continue-on-error: true
+        run: |
+          mkdir -p security-reports
+
+          bandit \
+            -r . \
+            -x ./backups,./disabled-plugins \
+            -f json \
+            -o security-reports/bandit.json
+
+          bandit \
+            -r . \
+            -x ./backups,./disabled-plugins
+
+      - name: Audit Python dependencies
+        continue-on-error: true
+        run: |
+          pip-audit \
+            -r requirements.txt \
+            --format=json \
+            --output=security-reports/pip-audit.json
+
+          pip-audit -r requirements.txt
+
+      - name: Upload code-security reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: code-security-reports
+          path: security-reports/
+          if-no-files-found: warn
+          retention-days: 14
+
+  secret-security:
+    name: Secret Scanning
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out complete history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  container-security:
+    name: Container Build and Security
+    runs-on: ubuntu-latest
+    needs:
+      - code-quality
+      - application-validation
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build container image
+        run: |
+          docker build \
+            --tag mack:${{ github.sha }} \
+            .
+
+      - name: Scan container image
+        uses: aquasecurity/trivy-action@master
+        with:
+          image-ref: mack:${{ github.sha }}
+          format: table
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+          exit-code: "0"
+
+      - name: Generate Trivy JSON report
+        uses: aquasecurity/trivy-action@master
+        with:
+          image-ref: mack:${{ github.sha }}
+          format: json
+          output: trivy-report.json
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+          exit-code: "0"
+
+      - name: Upload container-security report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: container-security-report
+          path: trivy-report.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  release-readiness:
+    name: Release Readiness
+    runs-on: ubuntu-latest
+    needs:
+      - code-quality
+      - application-validation
+      - code-security
+      - secret-security
+      - container-security
+    if: always()
+
+    steps:
+      - name: Evaluate required controls
+        env:
+          CODE_QUALITY: ${{ needs.code-quality.result }}
+          VALIDATION: ${{ needs.application-validation.result }}
+          CODE_SECURITY: ${{ needs.code-security.result }}
+          SECRET_SECURITY: ${{ needs.secret-security.result }}
+          CONTAINER_SECURITY: ${{ needs.container-security.result }}
+        run: |
+          echo "Code quality:       $CODE_QUALITY"
+          echo "Validation:         $VALIDATION"
+          echo "Code security:      $CODE_SECURITY"
+          echo "Secret security:    $SECRET_SECURITY"
+          echo "Container security: $CONTAINER_SECURITY"
+
+          if [ "$CODE_QUALITY" != "success" ] ||
+             [ "$VALIDATION" != "success" ] ||
+             [ "$SECRET_SECURITY" != "success" ] ||
+             [ "$CONTAINER_SECURITY" != "success" ]; then
+            echo "::error::Release readiness gate failed."
+            exit 1
+          fi
+
+          echo "Release readiness gate passed."
